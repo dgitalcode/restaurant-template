@@ -2,6 +2,8 @@
 
 A one-page website for a restaurant, in English, French and Arabic. Plain HTML, CSS and JavaScript: no framework, no packages, nothing to install on the server.
 
+**[See the live demo](https://dgitalcode-restaurant.netlify.app/)**, also in [French](https://dgitalcode-restaurant.netlify.app/fr/) and [Arabic](https://dgitalcode-restaurant.netlify.app/ar/).
+
 ![The first screen: a candlelit table under the words Dinner by candlelight](docs/home.webp)
 
 | The evening, hour by hour | The menu | Arabic, right to left |
