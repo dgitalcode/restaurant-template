@@ -1,0 +1,27 @@
+{
+  "name": "Lumière",
+  "url": "https://www.example.com",
+  "demo": true,
+  "phone": "+33 1 99 00 12 34",
+  "email": "hello@example.com",
+  "whatsapp": "",
+  "formEndpoint": "",
+  "timeZone": "Europe/Paris",
+  "currency": "EUR",
+  "map": "https://www.openstreetmap.org/export/embed.html?bbox=2.3440%2C48.8520%2C2.3560%2C48.8600&layer=mapnik",
+  "directions": "https://www.openstreetmap.org/#map=16/48.8560/2.3500",
+  "address": { "street": "12 rue des Lanternes", "postalCode": "75000", "city": "Paris", "country": "FR" },
+  "hours": {
+    "mon": null,
+    "tue": ["18:00", "23:00"],
+    "wed": ["18:00", "23:00"],
+    "thu": ["18:00", "23:00"],
+    "fri": ["18:00", "24:00"],
+    "sat": ["18:00", "24:00"],
+    "sun": ["18:00", "22:00"]
+  },
+  "bookingStep": 30,
+  "lastBookingBeforeClose": 90,
+  "maxGuests": 8,
+  "social": { "Instagram": "https://www.instagram.com/", "Facebook": "https://www.facebook.com/" }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "en", "dir": "ltr", "label": "English", "locale": "en-IE",
+  "title": "Lumière, dinner by candlelight",
+  "description": "A candlelit restaurant. Dinner from 18:00, Tuesday to Sunday. See the menu and book a table.",
+  "skip": "Skip to the content", "menuButton": "Menu", "close": "Close", "languages": "Languages",
+  "nav": { "evening": "The evening", "menu": "Menu", "book": "Book", "find": "Find us" },
+  "hero": { "title": "Dinner by candlelight", "text": "Forty seats, a short menu, and no lamps after sunset.", "book": "Book a table", "menu": "See the menu", "alt": "A round table for two in a dark room, lit by four candles" },
+  "open": { "until": "Open now, until {time}", "later": "Open today from {time}", "next": "Closed now, open {day} from {time}" },
+  "evening": { "title": "The evening, in order", "steps": [
+    { "time": "18:00", "photo": "terrace", "title": "Sunset on the terrace", "text": "Come early if you can. The first drinks are served outside while the lanterns are lit.", "alt": "Terrace tables with flowers and lanterns at sunset" },
+    { "time": "19:00", "photo": "kitchen", "title": "The first plates", "text": "The kitchen cooks what the market had that morning, so the menu changes with the season.", "alt": "A cook placing herbs on a plate with tweezers" },
+    { "time": "20:30", "photo": "room", "title": "The room by candlelight", "text": "The lamps go down. The tables are far enough apart to talk quietly.", "alt": "Dining room with white tablecloths and low light" },
+    { "time": "22:30", "photo": "bar", "title": "One more at the bar", "text": "Dessert, mint tea or a fresh juice at the counter. Nobody will rush you.", "alt": "Four drinks on a marble bar under warm light" } ] },
+  "menu": { "title": "Menu", "vegOnly": "Vegetarian dishes only", "print": "Print the menu", "note": "Tell us about allergies when you book. The kitchen uses nuts, milk, eggs and shellfish.", "none": "No vegetarian dish in this part.", "enlarge": "Enlarge the picture: {name}" },
+  "tags": { "veg": "Vegetarian", "vegan": "Vegan", "nuts": "Nuts", "milk": "Milk", "egg": "Egg", "shellfish": "Shellfish" },
+  "book": { "title": "Book a table", "text": "Choose a day and a time. We confirm every booking by phone or message.", "date": "Day", "time": "Time", "guests": "Guests", "name": "Name", "phone": "Phone", "note": "Allergies or requests (optional)", "send": "Request this table", "sendWhatsapp": "Continue in WhatsApp", "closed": "We are closed that day", "sending": "Sending…",
+    "ok": "We have your request. We will confirm it by phone or message.", "fail": "The request was not sent. Please call us on {phone}.", "demo": "This is a demo page, so nothing was sent. Your site can send this request to WhatsApp or to a form service.", "required": "Please fill in: {field}", "badPhone": "This phone number looks too short.",
+    "whatsapp": "Hello {restaurant}, I would like a table for {guests} on {date} at {time}. Name: {name}. Phone: {phone}.", "larger": "More than {max} guests? Call us on {phone}." },
+  "hours": { "title": "Opening hours", "closed": "Closed", "days": { "mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday", "fri": "Friday", "sat": "Saturday", "sun": "Sunday" } },
+  "find": { "title": "Find us", "map": "Show the map", "mapNote": "The map loads from OpenStreetMap, which will see your IP address.", "directions": "Get directions", "mapTitle": "Map around the restaurant" },
+  "footer": { "credit": "Template by D-GITALCODE", "demo": "Lumière is an invented restaurant. The pictures and the menu are examples." }
+}

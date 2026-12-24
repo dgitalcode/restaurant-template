@@ -1,0 +1,23 @@
+[
+  { "id": "starters", "name": { "en": "To start", "fr": "Pour commencer", "ar": "المقبلات" }, "items": [
+    { "price": 14, "tags": ["veg", "milk"], "name": { "en": "Tomatoes and burrata", "fr": "Tomates et burrata", "ar": "طماطم وبوراتا" }, "text": { "en": "Five kinds of tomato, basil oil, toasted bread", "fr": "Cinq variétés de tomates, huile de basilic, pain grillé", "ar": "خمسة أنواع من الطماطم وزيت الريحان وخبز محمص" } },
+    { "price": 19, "photo": "scallops", "tags": ["shellfish", "milk"], "name": { "en": "Seared scallops", "fr": "Saint-Jacques snackées", "ar": "محار مشوي" }, "text": { "en": "Cauliflower cream, caviar, chives", "fr": "Crème de chou-fleur, caviar, ciboulette", "ar": "كريمة القرنبيط وكافيار وثوم معمّر" } },
+    { "price": 12, "tags": ["vegan"], "name": { "en": "Roasted carrot soup", "fr": "Velouté de carottes rôties", "ar": "حساء الجزر المشوي" }, "text": { "en": "Cumin, orange, coriander", "fr": "Cumin, orange, coriandre", "ar": "كمون وبرتقال وكزبرة" } }
+  ]},
+  { "id": "mains", "name": { "en": "Main courses", "fr": "Plats", "ar": "الأطباق الرئيسية" }, "items": [
+    { "price": 34, "photo": "beef", "tags": [], "name": { "en": "Beef and bone marrow", "fr": "Bœuf et os à moelle", "ar": "لحم بقر ونخاع العظم" }, "text": { "en": "Served rare, truffle, dark gravy", "fr": "Servi saignant, truffe, jus corsé", "ar": "يُقدَّم قليل النضج مع الكمأة ومرق مركّز" } },
+    { "price": 28, "photo": "duck", "tags": ["milk"], "name": { "en": "Slow-cooked duck leg", "fr": "Cuisse de canard confite", "ar": "فخذ بط مطهو ببطء" }, "text": { "en": "Cherries, potato gratin", "fr": "Cerises, gratin de pommes de terre", "ar": "كرز وغراتان البطاطس" } },
+    { "price": 22, "tags": ["veg", "milk"], "name": { "en": "Wild mushroom risotto", "fr": "Risotto aux champignons", "ar": "ريزوتو الفطر البري" }, "text": { "en": "Chanterelles, thyme, aged cheese", "fr": "Girolles, thym, fromage affiné", "ar": "فطر الشانتريل وزعتر وجبن معتّق" } },
+    { "price": 20, "tags": ["vegan", "nuts"], "name": { "en": "Whole roasted cauliflower", "fr": "Chou-fleur rôti entier", "ar": "قرنبيط كامل مشوي" }, "text": { "en": "Almonds, raisins, lemon", "fr": "Amandes, raisins secs, citron", "ar": "لوز وزبيب وليمون" } }
+  ]},
+  { "id": "desserts", "name": { "en": "Desserts", "fr": "Desserts", "ar": "الحلويات" }, "items": [
+    { "price": 13, "photo": "souffle", "tags": ["veg", "milk", "egg"], "name": { "en": "Chocolate soufflé", "fr": "Soufflé au chocolat", "ar": "سوفليه الشوكولاتة" }, "text": { "en": "Vanilla custard. Allow 20 minutes", "fr": "Crème anglaise. Comptez 20 minutes", "ar": "كريمة الفانيلا. يحتاج إلى 20 دقيقة" } },
+    { "price": 12, "photo": "berries", "tags": ["veg", "milk"], "name": { "en": "Berry mousse", "fr": "Mousse aux fruits rouges", "ar": "موس التوت" }, "text": { "en": "Raspberry, blackberry, blueberry", "fr": "Framboise, mûre, myrtille", "ar": "توت العليق والتوت الأسود والأزرق" } },
+    { "price": 9, "tags": ["vegan"], "name": { "en": "Oranges with cinnamon", "fr": "Oranges à la cannelle", "ar": "برتقال بالقرفة" }, "text": { "en": "Orange blossom water, mint", "fr": "Eau de fleur d’oranger, menthe", "ar": "ماء الزهر ونعناع" } }
+  ]},
+  { "id": "drinks", "name": { "en": "Drinks", "fr": "Boissons", "ar": "المشروبات" }, "items": [
+    { "price": 8, "tags": ["vegan"], "name": { "en": "Grapefruit and rosemary", "fr": "Pamplemousse et romarin", "ar": "غريب فروت وإكليل الجبل" }, "text": { "en": "Pressed to order, sparkling water", "fr": "Pressé à la commande, eau pétillante", "ar": "يُعصر عند الطلب مع ماء فوار" } },
+    { "price": 8, "tags": ["vegan"], "name": { "en": "Cucumber and basil", "fr": "Concombre et basilic", "ar": "خيار وريحان" }, "text": { "en": "Lime, crushed ice", "fr": "Citron vert, glace pilée", "ar": "ليم وثلج مجروش" } },
+    { "price": 5, "tags": ["vegan"], "name": { "en": "Fresh mint tea", "fr": "Thé à la menthe fraîche", "ar": "شاي بالنعناع الطازج" }, "text": { "en": "A pot for two", "fr": "Une théière pour deux", "ar": "إبريق لشخصين" } }
+  ]}
+]

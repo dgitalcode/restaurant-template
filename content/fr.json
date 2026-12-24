@@ -1,0 +1,22 @@
+{
+  "code": "fr", "dir": "ltr", "label": "Français", "locale": "fr-FR",
+  "title": "Lumière, dîner aux chandelles",
+  "description": "Un restaurant éclairé à la bougie. Dîner dès 18:00, du mardi au dimanche. Consultez la carte et réservez.",
+  "skip": "Aller au contenu", "menuButton": "Menu", "close": "Fermer", "languages": "Langues",
+  "nav": { "evening": "La soirée", "menu": "Carte", "book": "Réserver", "find": "Venir" },
+  "hero": { "title": "Dîner aux chandelles", "text": "Quarante couverts, une carte courte et plus une lampe après le coucher du soleil.", "book": "Réserver une table", "menu": "Voir la carte", "alt": "Une table ronde pour deux dans une pièce sombre, éclairée par quatre bougies" },
+  "open": { "until": "Ouvert, jusqu’à {time}", "later": "Ouvert aujourd’hui dès {time}", "next": "Fermé, ouvre {day} à {time}" },
+  "evening": { "title": "La soirée, dans l’ordre", "steps": [
+    { "time": "18:00", "photo": "terrace", "title": "Le couchant en terrasse", "text": "Venez tôt si vous le pouvez. Les premiers verres se prennent dehors, pendant qu’on allume les lanternes.", "alt": "Tables de terrasse avec fleurs et lanternes au coucher du soleil" },
+    { "time": "19:00", "photo": "kitchen", "title": "Les premières assiettes", "text": "La cuisine travaille ce que le marché offrait le matin : la carte change donc avec la saison.", "alt": "Un cuisinier dépose des herbes sur une assiette à la pince" },
+    { "time": "20:30", "photo": "room", "title": "La salle à la bougie", "text": "Les lampes s’éteignent. Les tables sont assez espacées pour parler à voix basse.", "alt": "Salle aux nappes blanches sous une lumière douce" },
+    { "time": "22:30", "photo": "bar", "title": "Un dernier verre au bar", "text": "Dessert, thé à la menthe ou jus frais au comptoir. Personne ne vous pressera.", "alt": "Quatre boissons sur un bar en marbre sous une lumière chaude" } ] },
+  "menu": { "title": "La carte", "vegOnly": "Plats végétariens seulement", "print": "Imprimer la carte", "note": "Signalez vos allergies en réservant. La cuisine utilise des fruits à coque, du lait, des œufs et des fruits de mer.", "none": "Pas de plat végétarien dans cette partie.", "enlarge": "Agrandir la photo : {name}" },
+  "tags": { "veg": "Végétarien", "vegan": "Végan", "nuts": "Fruits à coque", "milk": "Lait", "egg": "Œuf", "shellfish": "Fruits de mer" },
+  "book": { "title": "Réserver une table", "text": "Choisissez un jour et une heure. Nous confirmons chaque réservation par téléphone ou message.", "date": "Jour", "time": "Heure", "guests": "Personnes", "name": "Nom", "phone": "Téléphone", "note": "Allergies ou demandes (facultatif)", "send": "Demander cette table", "sendWhatsapp": "Continuer dans WhatsApp", "closed": "Nous sommes fermés ce jour-là", "sending": "Envoi…",
+    "ok": "Nous avons bien reçu votre demande. Nous la confirmerons par téléphone ou message.", "fail": "La demande n’est pas partie. Appelez-nous au {phone}.", "demo": "Ceci est une page de démonstration : rien n’a été envoyé. Votre site peut envoyer cette demande vers WhatsApp ou un service de formulaire.", "required": "À compléter : {field}", "badPhone": "Ce numéro de téléphone semble trop court.",
+    "whatsapp": "Bonjour {restaurant}, je souhaite une table pour {guests}, le {date} à {time}. Nom : {name}. Téléphone : {phone}.", "larger": "Plus de {max} personnes ? Appelez-nous au {phone}." },
+  "hours": { "title": "Horaires", "closed": "Fermé", "days": { "mon": "Lundi", "tue": "Mardi", "wed": "Mercredi", "thu": "Jeudi", "fri": "Vendredi", "sat": "Samedi", "sun": "Dimanche" } },
+  "find": { "title": "Venir", "map": "Afficher le plan", "mapNote": "Le plan est chargé depuis OpenStreetMap, qui verra votre adresse IP.", "directions": "Itinéraire", "mapTitle": "Plan autour du restaurant" },
+  "footer": { "credit": "Modèle créé par D-GITALCODE", "demo": "Lumière est un restaurant inventé. Les images et la carte sont des exemples." }
+}

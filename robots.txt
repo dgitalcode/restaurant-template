@@ -1,5 +1,2 @@
-# See https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Allow: /
-
-Sitemap: https://lumiere-dining.com/sitemap.xml

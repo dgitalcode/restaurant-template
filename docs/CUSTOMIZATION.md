@@ -1,48 +1,27 @@
-# Customization Guide
+# Change the template
 
-Detailed guide for buyers customizing the Lumière Restaurant Template.
+## Bookings
 
-## Step-by-Step Customization
+In `content/restaurant.json`:
 
-### Step 1: Brand Identity
+| Setting | Meaning |
+|---|---|
+| `whatsapp` | Number with country code, digits only: `212600000000`. The visitor's WhatsApp opens with the message written. |
+| `formEndpoint` | Address of a form service, used when `whatsapp` is empty. It receives `date`, `time`, `guests`, `name`, `phone`, `note`. |
+| `bookingStep` | Minutes between two times |
+| `lastBookingBeforeClose` | Last booking, in minutes before closing |
+| `hours` | `null` for a closed day. Use `24:00` to close at midnight. Hours after midnight are not supported. |
 
-1. Open `index.html`
-2. Search for `<!-- EDIT: Restaurant Name -->`
-3. Replace "Lumière" with your restaurant name
-4. Update `<title>` and meta tags in `<head>`
+## Pictures
 
-### Step 2: Images
+Save each picture as WebP with these widths, and keep the names: `kitchen-480.webp`, `kitchen-960.webp`, `kitchen-1536.webp` (3:2). Two are different: `terrace` is upright, 480 and 700 wide, and `candles-tall.webp` (680 x 1024) is the first picture on phones. `share.jpg` (1200 x 630) appears when the link is shared.
 
-Replace files in `assets/images/` keeping the same filenames, or update paths in HTML.
+To give a dish a picture, add `"photo": "kitchen"` to it in `menu.json`. Use a photo of that dish only.
 
-### Step 3: Menu
+## Colours and type
 
-Edit the `#menu` section or copy structure from `js/config.js`.
+The first lines of `style.css` hold the colours. The four hours of the evening use `--dusk`, `--rose`, `--wine` and `--night`. The light on the first picture rests at `--x` and `--y`: move it if your picture has its light elsewhere.
 
-### Step 4: Contact
+## Another language
 
-Update phone, email, address, and Google Maps embed in `#reservation` and `#contact`.
-
-### Step 5: Social Media
-
-Update href values in footer `.social-links`.
-
-### Step 6: Colors
-
-Edit `css/variables.css` to match your brand palette.
-
-### Step 7: Forms (Production)
-
-Connect forms to your backend:
-
-**Formspree example:**
-```html
-<form action="https://formspree.io/f/YOUR_ID" method="POST">
-```
-
-**Netlify Forms:**
-Add `netlify` attribute to form tags when deploying to Netlify.
-
----
-
-Copyright © 2026 D-GITALCODE
+Copy `content/en.json`, translate it, add the language to `build()` and to the sitemap in `tools/build.mjs`, and add its names to `menu.json`. The tests tell you what is missing.

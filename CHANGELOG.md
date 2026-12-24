@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.0.0] - Unreleased
+
+### Changed
+- New design built on candlelight and the hours of one evening
+- One source for all texts, prices and hours in `content/`, written to plain pages by `tools/build.mjs`
+- Pictures as WebP in several sizes, fonts served from the site
+
+### Added
+- French and Arabic pages, with a right-to-left layout for Arabic
+- Booking through WhatsApp or a form service, limited to opening hours
+- Open or closed status, vegetarian filter, allergens, printed menu
+- Tests
+
+### Removed
+- Awards, reviews and quotes that named real guides and organisations
+- The success message of a form that sent nothing
+- Newsletter form without a service behind it
+
 ## [1.0.0] - 2026-06-15
 
 ### Added
