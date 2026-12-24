@@ -28,14 +28,17 @@
 
 <header class="top">
   <a class="logo" href="#main">Lumière</a>
-  <nav class="wide"><a href="#evening">The evening</a><a href="#menu">Menu</a><a href="#book">Book</a><a href="#find">Find us</a></nav>
-  <nav class="languages wide" aria-label="Languages"><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="fr/" lang="fr" hreflang="fr">Français</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav>
-  <button type="button" class="menu-button" data-open="site-menu">Menu</button>
+  <nav class="sections wide"><a href="#evening">The evening</a><a href="#menu">Menu</a><a href="#book">Book</a><a href="#find">Find us</a><span class="flame" aria-hidden="true"></span></nav>
+  <a class="call wide" href="tel:+33199001234"><bdi dir="ltr">+33 1 99 00 12 34</bdi></a>
+  <nav class="languages wide" aria-label="Languages"><a href="./" lang="en" hreflang="en" aria-current="true" aria-label="EN, English">EN</a><a href="fr/" lang="fr" hreflang="fr" aria-label="FR, Français">FR</a><a href="ar/" lang="ar" hreflang="ar" aria-label="ع, العربية">ع</a></nav>
+  <a class="button" href="#book">Book a table</a>
+  <button type="button" class="menu-button" data-open="site-menu" aria-label="Menu"><span></span></button>
 </header>
 <dialog id="site-menu" class="site-menu" aria-label="Menu">
-  <button type="button" data-close>Close</button>
-  <nav><a href="#evening">The evening</a><a href="#menu">Menu</a><a href="#book">Book</a><a href="#find">Find us</a></nav>
-  <nav class="languages" aria-label="Languages"><a href="./" lang="en" hreflang="en" aria-current="true">English</a><a href="fr/" lang="fr" hreflang="fr">Français</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></nav>
+  <div class="menu-top"><p class="logo">Lumière</p><button type="button" data-close>Close</button></div>
+  <nav class="doors"><a href="#evening"><img src="images/terrace-480.webp" alt="" loading="lazy" decoding="async"><span>The evening</span></a><a href="#menu"><img src="images/duck-480.webp" alt="" loading="lazy" decoding="async"><span>Menu</span></a><a href="#book"><img src="images/room-480.webp" alt="" loading="lazy" decoding="async"><span>Book</span></a><a href="#find"><img src="images/bar-480.webp" alt="" loading="lazy" decoding="async"><span>Find us</span></a></nav>
+  <p class="menu-facts"><span class="status" hidden></span><a href="tel:+33199001234"><bdi dir="ltr">+33 1 99 00 12 34</bdi></a></p>
+  <nav class="languages" aria-label="Languages"><a href="./" lang="en" hreflang="en" aria-current="true" aria-label="EN, English">EN</a><a href="fr/" lang="fr" hreflang="fr" aria-label="FR, Français">FR</a><a href="ar/" lang="ar" hreflang="ar" aria-label="ع, العربية">ع</a></nav>
 </dialog>
 
 <main id="main">

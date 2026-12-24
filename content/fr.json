@@ -1,5 +1,5 @@
 {
-  "code": "fr", "dir": "ltr", "label": "Français", "locale": "fr-FR",
+  "code": "fr", "dir": "ltr", "label": "Français", "short": "FR", "locale": "fr-FR",
   "title": "Lumière, dîner aux chandelles",
   "description": "Un restaurant éclairé à la bougie. Dîner dès 18:00, du mardi au dimanche. Consultez la carte et réservez.",
   "skip": "Aller au contenu", "menuButton": "Menu", "close": "Fermer", "languages": "Langues",

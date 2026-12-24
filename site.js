@@ -17,7 +17,6 @@ function restaurantNow() {
 {
   const now = restaurantNow();
   const today = data.hours[now.day];
-  const status = $('.status');
   let text;
   if (today && now.minute >= minutes(today[0]) && now.minute < minutes(today[1])) text = fill(data.open.until, { time: shown(today[1]) });
   else if (today && now.minute < minutes(today[0])) text = fill(data.open.later, { time: today[0] });
@@ -26,7 +25,29 @@ function restaurantNow() {
     const next = DAYS.map((_, i) => DAYS[(start + 1 + i) % 7]).find((d) => data.hours[d]);
     if (next) text = fill(data.open.next, { day: document.documentElement.lang === 'fr' ? data.days[next].toLowerCase() : data.days[next], time: data.hours[next][0] });
   }
-  if (text) { status.textContent = text; status.hidden = false; }
+  if (text) for (const status of document.querySelectorAll('.status')) { status.textContent = text; status.hidden = false; }
+}
+
+/* The bar: solid once the first screen is behind it, with the flame under the part being read */
+{
+  const top = $('.top');
+  const flame = $('.flame');
+  const seen = new Set();
+  const place = () => {
+    const link = $('.sections [aria-current]');
+    flame.toggleAttribute('data-lit', !!link);
+    if (link) flame.style.left = `${link.offsetLeft + link.offsetWidth / 2}px`;
+  };
+  new IntersectionObserver(([hero]) => top.toggleAttribute('data-solid', !hero.isIntersecting), { rootMargin: '-90px 0px 0px' }).observe($('.hero-text'));
+  const watcher = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) seen[isIntersecting ? 'add' : 'delete'](target.id);
+    for (const link of document.querySelectorAll('.sections a')) {
+      if (seen.has(link.hash.slice(1))) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
+    }
+    place();
+  }, { rootMargin: '-45% 0px -54% 0px' });
+  for (const link of document.querySelectorAll('.sections a')) watcher.observe($(link.hash));
+  addEventListener('resize', place);
 }
 
 /* The visitor carries the candle */

@@ -7,7 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [2.0.0] - Unreleased
+## [2.1.0] - 2026-12-24
+
+### Added
+- The top bar stays on the screen, with a booking button always in reach
+- A flame in the bar marks the part being read
+- Full-screen menu on phones, with pictures, opening status and phone number
+
+## [2.0.0] - 2026-12-24
 
 ### Changed
 - New design built on candlelight and the hours of one evening

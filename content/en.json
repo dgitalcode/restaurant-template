@@ -1,5 +1,5 @@
 {
-  "code": "en", "dir": "ltr", "label": "English", "locale": "en-IE",
+  "code": "en", "dir": "ltr", "label": "English", "short": "EN", "locale": "en-IE",
   "title": "Lumière, dinner by candlelight",
   "description": "A candlelit restaurant. Dinner from 18:00, Tuesday to Sunday. See the menu and book a table.",
   "skip": "Skip to the content", "menuButton": "Menu", "close": "Close", "languages": "Languages",

@@ -12,6 +12,7 @@ A one-page website for a restaurant, in English, French and Arabic. Plain HTML, 
 
 - **Booking.** The form offers only the days and times when the restaurant is open. It sends the request to WhatsApp, or to any form service that accepts a POST.
 - **Menu.** Prices, allergens, a vegetarian filter, and a button that prints the menu on one A4 page.
+- **A bar that stays.** The booking button is always in reach, and a small flame marks the part being read. On phones the menu fills the screen, with pictures.
 - **Open now.** The page tells visitors if the restaurant is open, using its own time zone.
 - **Three languages.** Each has its own address for search engines. Arabic is laid out right to left.
 - **Light.** The first visit loads less than half a megabyte on a phone. Fonts are on your own server, and the map loads only when a visitor asks for it.

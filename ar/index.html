@@ -28,14 +28,17 @@
 
 <header class="top">
   <a class="logo" href="#main">Lumière</a>
-  <nav class="wide"><a href="#evening">الأمسية</a><a href="#menu">قائمة الطعام</a><a href="#book">احجز</a><a href="#find">العنوان</a></nav>
-  <nav class="languages wide" aria-label="اللغات"><a href=".././" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="true">العربية</a></nav>
-  <button type="button" class="menu-button" data-open="site-menu">القائمة</button>
+  <nav class="sections wide"><a href="#evening">الأمسية</a><a href="#menu">قائمة الطعام</a><a href="#book">احجز</a><a href="#find">العنوان</a><span class="flame" aria-hidden="true"></span></nav>
+  <a class="call wide" href="tel:+33199001234"><bdi dir="ltr">+33 1 99 00 12 34</bdi></a>
+  <nav class="languages wide" aria-label="اللغات"><a href=".././" lang="en" hreflang="en" aria-label="EN, English">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="FR, Français">FR</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="true" aria-label="ع, العربية">ع</a></nav>
+  <a class="button" href="#book">احجز طاولة</a>
+  <button type="button" class="menu-button" data-open="site-menu" aria-label="القائمة"><span></span></button>
 </header>
 <dialog id="site-menu" class="site-menu" aria-label="القائمة">
-  <button type="button" data-close>إغلاق</button>
-  <nav><a href="#evening">الأمسية</a><a href="#menu">قائمة الطعام</a><a href="#book">احجز</a><a href="#find">العنوان</a></nav>
-  <nav class="languages" aria-label="اللغات"><a href=".././" lang="en" hreflang="en">English</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="true">العربية</a></nav>
+  <div class="menu-top"><p class="logo">Lumière</p><button type="button" data-close>إغلاق</button></div>
+  <nav class="doors"><a href="#evening"><img src="../images/terrace-480.webp" alt="" loading="lazy" decoding="async"><span>الأمسية</span></a><a href="#menu"><img src="../images/duck-480.webp" alt="" loading="lazy" decoding="async"><span>قائمة الطعام</span></a><a href="#book"><img src="../images/room-480.webp" alt="" loading="lazy" decoding="async"><span>احجز</span></a><a href="#find"><img src="../images/bar-480.webp" alt="" loading="lazy" decoding="async"><span>العنوان</span></a></nav>
+  <p class="menu-facts"><span class="status" hidden></span><a href="tel:+33199001234"><bdi dir="ltr">+33 1 99 00 12 34</bdi></a></p>
+  <nav class="languages" aria-label="اللغات"><a href=".././" lang="en" hreflang="en" aria-label="EN, English">EN</a><a href="../fr/" lang="fr" hreflang="fr" aria-label="FR, Français">FR</a><a href="../ar/" lang="ar" hreflang="ar" aria-current="true" aria-label="ع, العربية">ع</a></nav>
 </dialog>
 
 <main id="main">

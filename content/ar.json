@@ -1,5 +1,5 @@
 {
-  "code": "ar", "dir": "rtl", "label": "العربية", "locale": "ar-MA-u-nu-latn",
+  "code": "ar", "dir": "rtl", "label": "العربية", "short": "ع", "locale": "ar-MA-u-nu-latn",
   "title": "Lumière، عشاء على ضوء الشموع",
   "description": "مطعم على ضوء الشموع. العشاء من 18:00، من الثلاثاء إلى الأحد. اطّلع على القائمة واحجز طاولتك.",
   "skip": "انتقل إلى المحتوى", "menuButton": "القائمة", "close": "إغلاق", "languages": "اللغات",

@@ -67,8 +67,10 @@ export function page(r, menu, languages, code) {
   const phone = `<a href="${phoneHref}">${ltr(r.phone)}</a>`;
   const price = new Intl.NumberFormat(t.locale, { style: 'currency', currency: r.currency, maximumFractionDigits: 0 });
   const nav = Object.entries(t.nav).map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('');
+  const doors = Object.entries({ evening: 'terrace', menu: 'duck', book: 'room', find: 'bar' }).map(([id, picture]) =>
+    `<a href="#${id}"><img src="${base}images/${picture}-480.webp" alt="" loading="lazy" decoding="async"><span>${esc(t.nav[id])}</span></a>`).join('');
   const switcher = Object.values(languages).map((l) =>
-    `<a href="${base}${path(l.code) || './'}" lang="${l.code}" hreflang="${l.code}"${l.code === code ? ' aria-current="true"' : ''}>${esc(l.label)}</a>`).join('');
+    `<a href="${base}${path(l.code) || './'}" lang="${l.code}" hreflang="${l.code}"${l.code === code ? ' aria-current="true"' : ''} aria-label="${esc(l.short)}, ${esc(l.label)}">${esc(l.short)}</a>`).join('');
   const json = (value) => JSON.stringify(value).replace(/</g, '\\u003c');
   const allSlots = [...new Set(DAYS.flatMap((d) => slots(r.hours[d], r.bookingStep, r.lastBookingBeforeClose)))].sort();
 
@@ -137,13 +139,16 @@ ${Object.keys(languages).map((c) => `<link rel="alternate" hreflang="${c}" href=
 
 <header class="top">
   <a class="logo" href="#main">${esc(r.name)}</a>
-  <nav class="wide">${nav}</nav>
+  <nav class="sections wide">${nav}<span class="flame" aria-hidden="true"></span></nav>
+  <a class="call wide" href="${phoneHref}">${ltr(r.phone)}</a>
   <nav class="languages wide" aria-label="${esc(t.languages)}">${switcher}</nav>
-  <button type="button" class="menu-button" data-open="site-menu">${esc(t.menuButton)}</button>
+  <a class="button" href="#book">${esc(t.hero.book)}</a>
+  <button type="button" class="menu-button" data-open="site-menu" aria-label="${esc(t.menuButton)}"><span></span></button>
 </header>
 <dialog id="site-menu" class="site-menu" aria-label="${esc(t.menuButton)}">
-  <button type="button" data-close>${esc(t.close)}</button>
-  <nav>${nav}</nav>
+  <div class="menu-top"><p class="logo">${esc(r.name)}</p><button type="button" data-close>${esc(t.close)}</button></div>
+  <nav class="doors">${doors}</nav>
+  <p class="menu-facts"><span class="status" hidden></span>${phone}</p>
   <nav class="languages" aria-label="${esc(t.languages)}">${switcher}</nav>
 </dialog>
 
