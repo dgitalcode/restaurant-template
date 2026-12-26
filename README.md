@@ -43,6 +43,6 @@ To look at it on your computer: `python -m http.server 8080`, then open http://l
 
 ## Limits
 
-The form sends a request. It does not check which tables are free. Fonts are under the SIL Open Font License (see `fonts/`). For the rest, see [LICENSE](LICENSE).
+The form sends a request. It does not check which tables are free. Fonts are under the SIL Open Font License (see `fonts/`). The code and texts are under the [MIT License](LICENSE). The pictures are samples for the demo and are not part of it: replace them with your own.
 
 Made by [D-GITALCODE](https://www.dgitalcode.com).

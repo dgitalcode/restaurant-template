@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "description": "Restaurant website in English, French and Arabic, without dependencies",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "scripts": { "build": "node tools/build.mjs", "test": "node --test" }
 }
